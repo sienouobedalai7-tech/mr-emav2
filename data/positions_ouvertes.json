@@ -1,1 +1,44 @@
-[]
+[
+  {
+    "id": "GBPAUD=X_2026-12-07T12:09:18.352515+00:00",
+    "ticker": "GBPAUD=X",
+    "ticker_display": "GBP/AUD",
+    "asset_type": "forex",
+    "direction": "ACHAT",
+    "prix_entree": 1.96956,
+    "stop_loss": 1.96772,
+    "take_profit_1": 1.9725,
+    "take_profit_2": 1.97397,
+    "take_profit_3": null,
+    "rr_tp1": 1.6,
+    "pips_risque": 18.4,
+    "ouverte_le": "2026-12-07T12:09:18.352515+00:00",
+    "statut": "OUVERTE",
+    "tp1_touche": false,
+    "tp2_touche": false,
+    "tp3_touche": false,
+    "resultat_pips": null,
+    "fermee_le": null
+  },
+  {
+    "id": "AUDCAD=X_2026-12-07T12:09:22.996269+00:00",
+    "ticker": "AUDCAD=X",
+    "ticker_display": "AUD/CAD",
+    "asset_type": "forex",
+    "direction": "VENTE",
+    "prix_entree": 0.93793,
+    "stop_loss": 0.93987,
+    "take_profit_1": 0.93482,
+    "take_profit_2": 0.93327,
+    "take_profit_3": null,
+    "rr_tp1": 1.6,
+    "pips_risque": 19.4,
+    "ouverte_le": "2026-12-07T12:09:22.996269+00:00",
+    "statut": "OUVERTE",
+    "tp1_touche": false,
+    "tp2_touche": false,
+    "tp3_touche": false,
+    "resultat_pips": null,
+    "fermee_le": null
+  }
+]
