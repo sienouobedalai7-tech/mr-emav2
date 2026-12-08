@@ -1,26 +1,5 @@
 [
   {
-    "id": "GBPUSD=X_2026-12-08T12:31:06.696848+00:00",
-    "ticker": "GBPUSD=X",
-    "ticker_display": "GBP/USD",
-    "asset_type": "forex",
-    "direction": "VENTE",
-    "prix_entree": 1.29804,
-    "stop_loss": 1.29893,
-    "take_profit_1": 1.29663,
-    "take_profit_2": 1.29592,
-    "take_profit_3": null,
-    "rr_tp1": 1.6,
-    "pips_risque": 8.8,
-    "ouverte_le": "2026-12-08T12:31:06.696848+00:00",
-    "statut": "OUVERTE",
-    "tp1_touche": false,
-    "tp2_touche": false,
-    "tp3_touche": false,
-    "resultat_pips": null,
-    "fermee_le": null
-  },
-  {
     "id": "EURAUD=X_2026-12-08T12:31:10.770792+00:00",
     "ticker": "EURAUD=X",
     "ticker_display": "EUR/AUD",
