@@ -1,26 +1,5 @@
 [
   {
-    "id": "GBPUSD=X_2026-12-09T07:58:35.867727+00:00",
-    "ticker": "GBPUSD=X",
-    "ticker_display": "GBP/USD",
-    "asset_type": "forex",
-    "direction": "ACHAT",
-    "prix_entree": 1.30234,
-    "stop_loss": 1.30167,
-    "take_profit_1": 1.30341,
-    "take_profit_2": 1.30394,
-    "take_profit_3": null,
-    "rr_tp1": 1.6,
-    "pips_risque": 6.7,
-    "ouverte_le": "2026-12-09T07:58:35.867727+00:00",
-    "statut": "OUVERTE",
-    "tp1_touche": false,
-    "tp2_touche": false,
-    "tp3_touche": false,
-    "resultat_pips": null,
-    "fermee_le": null
-  },
-  {
     "id": "EURCHF=X_2026-12-09T07:58:45.974706+00:00",
     "ticker": "EURCHF=X",
     "ticker_display": "EUR/CHF",
