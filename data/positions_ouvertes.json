@@ -1,1 +1,23 @@
-[]
+[
+  {
+    "id": "USDJPY=X_2026-12-23T01:46:13.749224+00:00",
+    "ticker": "USDJPY=X",
+    "ticker_display": "USD/JPY",
+    "asset_type": "forex",
+    "direction": "ACHAT",
+    "prix_entree": 161.66901,
+    "stop_loss": 161.58637,
+    "take_profit_1": 161.80123,
+    "take_profit_2": 161.86734,
+    "take_profit_3": null,
+    "rr_tp1": 1.6,
+    "pips_risque": 8.3,
+    "ouverte_le": "2026-12-23T01:46:13.749224+00:00",
+    "statut": "OUVERTE",
+    "tp1_touche": false,
+    "tp2_touche": false,
+    "tp3_touche": false,
+    "resultat_pips": null,
+    "fermee_le": null
+  }
+]
