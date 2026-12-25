@@ -3022,5 +3022,26 @@
     "tp3_touche": false,
     "resultat_pips": 35.3,
     "fermee_le": "2026-12-24T06:52:27.370391+00:00"
+  },
+  {
+    "id": "CADJPY=X_2026-12-25T00:06:46.157621+00:00",
+    "ticker": "CADJPY=X",
+    "ticker_display": "CAD/JPY",
+    "asset_type": "forex",
+    "direction": "ACHAT",
+    "prix_entree": 112.914,
+    "stop_loss": 112.7815,
+    "take_profit_1": 113.126,
+    "take_profit_2": 113.232,
+    "take_profit_3": 113.338,
+    "rr_tp1": 1.6,
+    "pips_risque": 13.2,
+    "ouverte_le": "2026-12-25T00:06:46.157621+00:00",
+    "statut": "FERMEE_EXPIREE",
+    "tp1_touche": false,
+    "tp2_touche": false,
+    "tp3_touche": false,
+    "resultat_pips": -5.4,
+    "fermee_le": "2026-12-25T18:58:56.682563+00:00"
   }
 ]
